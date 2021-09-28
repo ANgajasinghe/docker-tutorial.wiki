@@ -36,7 +36,7 @@ Welcome to the docker-tutorial wiki!
 - `docker container ls ` -> View containers.
 - `docker pull` - `docker pull <image name>` -> This command is used to pull images from the docker repository(hub.docker.com).
 - `docker run` - `docker run -it -d <image name>` -> This command is used to create a container from an image.
-- `docker run` - `docker run -it -d <image name> -name myfiestcontainer` -> This command name a container.
+- `docker run` - `docker run -it -d <image name> --name myfiestcontainer` -> This command name a container.
 
 ***
 
