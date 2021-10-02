@@ -70,6 +70,33 @@
 * Survives container shutdown/restart/removal on the host file system.
 * Can be reused for the same container.
 
+# Argument and Environment variables
+
+* Docker supports build-time Arguments and runtime Environment variables.
+
+## Argument (ARG)
+
+* Can define inside the docker file.
+* Cannot assessable for outside world or application code.
+* Only use inside the docker file.
+* We can plug values into a docker image without hardcoding it when the image is building.
+
+![usage of arg](https://euuxswablrvfihzxbfml.supabase.in/storage/v1/object/public/github/docker/argument-docker.png)
+
+* set in the build time ` docker build . --rm  --label "Created-BY-Akalanka" -t "feedback-node:dev" --build-arg DEFAULT_PORT=8000 `
+
+## Environment Variables (ENV)
+
+* Can define inside the docker file.
+* Can set by command.
+* Can assessable for docker image and application code.
+
+![env-docker](https://euuxswablrvfihzxbfml.supabase.in/storage/v1/object/public/github/docker/env-docker.png)
+
+* set in the build time ` docker run -d -p 3000:80 --env PORT=8080  --name feedbackapp  feedback-node:env `
+ 
+
+ 
 
 
 
